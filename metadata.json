@@ -1,0 +1,5 @@
+{
+  "name": "NexusBridge Pro",
+  "description": "A high-performance cross-chain bridge simulator and developer toolkit supporting CCTP, LayerZero, and Burn-and-Mint protocols across Mainnets, Testnets, and Tenderly Virtual Networks.",
+  "requestFramePermissions": []
+}
